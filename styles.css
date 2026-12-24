@@ -9,7 +9,7 @@
   --sage-50:#e3ebe4;--sage-200:#b8c9bc;--sage-400:#7a9380;
   --sage-600:#4a6a54;--sage-800:#2d4535;
   --ink:#1c2321;--ink-soft:#3d4644;--muted:#716a5d;
-  --clay:#b86f50;--clay-soft:#d8a48f;
+  --clay:#9f5738;--clay-soft:#d8a48f;
   --max:1240px;--gutter:clamp(20px,4vw,48px);--radius:4px;
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -95,7 +95,7 @@ footer{background:var(--linen-2);padding:60px 0 24px;color:var(--ink-soft)}
 .foot-brand{max-width:32ch}
 .foot-brand .brand{margin-bottom:16px}
 .foot-brand p{font-size:.9rem;line-height:1.7}
-.foot-col h4{font-family:'Inter',sans-serif;font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-600);margin-bottom:16px}
+.foot-col h3{font-family:'Inter',sans-serif;font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sage-600);margin-bottom:16px}
 .foot-col ul{display:flex;flex-direction:column;gap:10px}
 .foot-col a{font-size:.9rem;color:var(--ink-soft);transition:color .2s}
 .foot-col a:hover{color:var(--sage-800)}
@@ -275,3 +275,8 @@ footer{background:var(--linen-2);padding:60px 0 24px;color:var(--ink-soft)}
   .pristup-grid{grid-template-columns:1fr;gap:18px}
   .pristup-card{padding:30px 26px}
 }
+
+/* přístupnost */
+.skip-link{position:absolute;left:12px;top:-80px;z-index:10000;background:#2d4535;color:#f5efe4;padding:12px 20px;border-radius:8px;transition:top .15s}
+.skip-link:focus{top:12px}
+main:focus{outline:none}

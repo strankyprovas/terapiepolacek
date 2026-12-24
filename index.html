@@ -3,9 +3,19 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Mgr. Martin Poláček — psychoterapie Plzeň | gestalt přístup & arteterapie</title>
+  <title>Psychoterapie Plzeň – Mgr. Martin Poláček | Gestalt terapie</title>
     <link rel="canonical" href="https://terapiepolacek.cz/">
-  <meta name="description" content="Psychoterapie v Plzni — individuální terapie pro dospívající, mladé dospělé a rodiny. Gestalt přístup, arteterapie. Mgr. Martin Poláček, Zikmunda Wintra 21." />
+  <meta name="description" content="Psychoterapie v Plzni pro děti, dospívající, mladé dospělé i dospělé. Gestalt přístup a prvky arteterapie. Informace o nabídce, průběhu terapie a pracovně." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:site_name" content="Mgr. Martin Poláček – psychoterapie Plzeň" />
+  <meta property="og:title" content="Psychoterapie Plzeň – Mgr. Martin Poláček | Gestalt terapie" />
+  <meta property="og:description" content="Psychoterapie v Plzni pro děti, dospívající, mladé dospělé i dospělé. Gestalt přístup a prvky arteterapie. Informace o nabídce, průběhu terapie a pracovně." />
+  <meta property="og:url" content="https://terapiepolacek.cz/" />
+  <meta property="og:image" content="https://terapiepolacek.cz/photos/og-uvod.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#f5efe4" />
   <link rel="stylesheet" href="fonts.css" />
 
@@ -25,7 +35,7 @@
       --ink:          #1c2321;
       --ink-soft:     #3d4644;
       --muted:        #716a5d;
-      --clay:         #b86f50;
+      --clay:         #9f5738;
       --clay-soft:    #d8a48f;
 
       --max:          1240px;
@@ -221,11 +231,13 @@
     }
     .hero-badge.full .hb-dot{background:var(--clay)}
 
-    .hero-title{margin-bottom:28px}
+    .hero-title{margin-bottom:18px;font-size:clamp(2.3rem,4.4vw,3.7rem)}
+    .hero-motto{font-size:clamp(1.3rem,2vw,1.65rem);font-style:italic;color:var(--clay);line-height:1.35;margin-bottom:24px}
     .hero-title em{font-style:italic;color:var(--sage-600)}
     .hero-title .amp{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--clay)}
 
-    .hero-sub{font-size:1.1rem;color:var(--ink-soft);line-height:1.75;max-width:52ch;margin-bottom:36px}
+    .hero-sub{font-size:1.1rem;color:var(--ink-soft);line-height:1.75;max-width:56ch;margin-bottom:16px}
+    .hero-sub + .hero-actions{margin-top:32px}
 
     .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px}
 
@@ -553,7 +565,7 @@
       font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:500;
       margin:-62px auto 22px;border:6px solid var(--linen-2);
     }
-    .prubeh-step h4{margin-bottom:10px;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;color:var(--ink)}
+    .prubeh-step h3{margin-bottom:10px;font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:500;color:var(--ink)}
     .prubeh-step p{font-size:.9rem;color:var(--ink-soft);line-height:1.65}
 
     /* ========================================================= */
@@ -668,7 +680,7 @@
     .foot-brand{max-width:32ch}
     .foot-brand .brand{margin-bottom:16px}
     .foot-brand p{font-size:.9rem;line-height:1.7}
-    .foot-col h4{
+    .foot-col h3{
       font-family:'Inter',sans-serif;font-size:.76rem;font-weight:600;
       letter-spacing:.14em;text-transform:uppercase;color:var(--sage-600);
       margin-bottom:16px;
@@ -733,9 +745,74 @@
       .omne-photos .ph-lg{grid-row:auto;aspect-ratio:4/5}
       .foot-bottom{flex-direction:column;align-items:flex-start}
     }
-  </style>
+  .skip-link{position:absolute;left:12px;top:-80px;z-index:10000;background:#2d4535;color:#f5efe4;padding:12px 20px;border-radius:8px;transition:top .15s}
+.skip-link:focus{top:12px}
+main:focus{outline:none}
+</style>
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://terapiepolacek.cz/#praxe",
+   "name": "Mgr. Martin Poláček – psychoterapie Plzeň",
+   "description": "Individuální psychoterapie v Plzni pro děti od 8 let, dospívající a dospělé. Gestalt přístup a prvky arteterapie.",
+   "url": "https://terapiepolacek.cz/",
+   "telephone": "+420739019133",
+   "email": "info@terapiepolacek.cz",
+   "image": "https://terapiepolacek.cz/photos/og-uvod.jpg",
+   "priceRange": "1000–1800 Kč",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "IČO",
+    "value": "09438661"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Zikmunda Wintra 21",
+    "postalCode": "301 00",
+    "addressLocality": "Plzeň",
+    "addressCountry": "CZ"
+   },
+   "areaServed": "Plzeň",
+   "founder": {
+    "@id": "https://terapiepolacek.cz/#osoba"
+   },
+   "sameAs": [
+    "https://www.firmy.cz/detail/13888345-mgr-martin-polacek-psychoterapie-plzen-jizni-predmesti.html"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://terapiepolacek.cz/#osoba",
+   "name": "Martin Poláček",
+   "honorificPrefix": "Mgr.",
+   "jobTitle": "Psychoterapeut",
+   "url": "https://terapiepolacek.cz/o-mne.html",
+   "image": "https://terapiepolacek.cz/photos/portrait.jpg",
+   "knowsAbout": [
+    "Gestalt psychoterapie",
+    "Arteterapie",
+    "Psychoterapie dospívajících"
+   ],
+   "memberOf": [
+    {
+     "@type": "Organization",
+     "name": "Česká asociace pro psychoterapii"
+    },
+    {
+     "@type": "Organization",
+     "name": "Česká společnost pro Gestalt terapii"
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
+<a class="skip-link" href="#obsah">Přeskočit na obsah</a>
 
 <!-- DEMO BANNER -->
 
@@ -749,7 +826,7 @@
         <span class="brand-mark">mp</span>
         <span class="brand-text">
           <strong>Mgr. Martin Poláček</strong>
-          <small>Poradenská psychoterapie · Plzeň</small>
+          <small>Psychoterapie · Plzeň</small>
         </span>
       </a>
       <nav aria-label="Hlavní navigace">
@@ -784,6 +861,8 @@
   </div>
 </header>
 
+<main id="obsah" tabindex="-1">
+
 <!-- ========== HERO ========== -->
 <section id="hero">
   <div class="wrap">
@@ -795,14 +874,21 @@
           <span>Aktuálně mám plnou kapacitu a nepřijímám nové klienty</span>
         </div>
         <h1 class="hero-title serif">
-          Terapie, která&nbsp;ctí<br>
-          <em>vaše vlastní tempo</em><br>
-          <span>a osobní cestu.</span>
+          Psychoterapie v&nbsp;Plzni <em>pro&nbsp;děti, dospívající a&nbsp;dospělé</em>
         </h1>
+        <p class="hero-motto serif">Terapie, která ctí vaše vlastní tempo a&nbsp;osobní cestu.</p>
         <p class="hero-sub">
-          Psychoterapeutická praxe v Plzni pro dospívající, mladé dospělé a jejich rodiny.
-          Bezpečný prostor, v němž se dá dýchat, cítit a být sám sebou — s gestalt přístupem
-          a prvky arteterapie.
+          Nabízím individuální psychoterapii v&nbsp;Plzni především pro dospívající, ale i&nbsp;děti
+          od&nbsp;8&nbsp;let a&nbsp;dospělé. Věnuji se také konzultacím pro rodiče, kteří hledají cestu,
+          jak lépe porozumět svému dítěti a&nbsp;podpořit ho v&nbsp;náročném období.
+        </p>
+        <p class="hero-sub">
+          Vycházím z&nbsp;gestalt psychoterapie a&nbsp;využívám také prvky arteterapie. Vytvářím bezpečný
+          prostor pro rozhovor, sebepoznání a&nbsp;hledání vlastních cest ke&nbsp;změně. Někdy pomáhá mluvit,
+          jindy kreslit, pracovat s&nbsp;obrázkovými kartami nebo využít jiné tvořivé prostředky.
+        </p>
+        <p class="hero-sub">
+          Praxi mám v&nbsp;Plzni na Jižním Předměstí, v&nbsp;ulici Zikmunda Wintra&nbsp;21.
         </p>
         <div class="hero-actions">
           <a href="tel:+420739019133" class="btn btn-primary">
@@ -819,13 +905,13 @@
           </div>
           <div class="cred cred-badge">
             <a href="https://csgt.cz/terapeuti-plzensky-kraj/" target="_blank" rel="noopener" aria-label="Řádný člen České společnosti pro Gestalt terapii">
-              <img src="photos/csgt-logo.png" alt="ČSGT – Řádný člen" />
+              <img src="photos/csgt-logo.png" alt="ČSGT – Řádný člen" width="168" height="79" />
             </a>
             <span>Řádný člen České společnosti<br>pro Gestalt terapii</span>
           </div>
           <div class="cred cred-badge">
             <a href="https://czap.cz/adresar" target="_blank" rel="noopener" aria-label="Řádný člen České asociace pro psychoterapii">
-              <img src="photos/cap-badge.png" alt="ČAP – Řádný člen" />
+              <img src="photos/cap-badge.png" alt="ČAP – Řádný člen" width="277" height="277" />
             </a>
             <span>Řádný člen České asociace<br>pro psychoterapii</span>
           </div>
@@ -834,7 +920,7 @@
 
       <div class="hero-portrait" data-r data-d="1">
         <div class="frame">
-          <img src="photos/portrait.jpg" alt="Mgr. Martin Poláček – psychoterapeut Plzeň" />
+          <img src="photos/portrait.webp" alt="Mgr. Martin Poláček – psychoterapeut Plzeň" width="1000" height="666" />
           <div class="hero-meta">
             <span class="hero-meta-tag"><span class="dot"></span>Pracovna Plzeň — Jižní Předměstí</span>
           </div>
@@ -859,9 +945,9 @@
   <div class="wrap">
     <div class="omne-grid">
       <div class="omne-photos" data-r>
-        <div class="ph ph-lg"><img src="photos/krasy/priroda/priroda-01.jpg" alt="Z prostředí, které mě inspiruje — klid lesního potoka" loading="lazy" /></div>
-        <div class="ph ph-sm"><img src="photos/krasy/detail/detail-01.jpg" alt="Pozornost k detailu — kapky na listu" loading="lazy" /></div>
-        <div class="ph ph-sm"><img src="photos/akvarel-1.jpg" alt="„Za oponou" — vlastní tvorba, akvarel" loading="lazy" /></div>
+        <div class="ph ph-lg"><img src="photos/krasy/priroda/priroda-01.webp" alt="Z prostředí, které mě inspiruje — klid lesního potoka" loading="lazy" width="780" height="1040" /></div>
+        <div class="ph ph-sm"><img src="photos/krasy/detail/detail-01.webp" alt="Pozornost k detailu — kapky na listu" loading="lazy" width="780" height="1040" /></div>
+        <div class="ph ph-sm"><img src="photos/akvarel-1.webp" alt="„Za oponou“ — vlastní tvorba, akvarel" loading="lazy" width="457" height="342" /></div>
       </div>
       <div class="omne-text" data-r data-d="1">
         <div class="eyebrow">O mně</div>
@@ -1038,7 +1124,7 @@
       </div>
 
       <div class="metoda-photo" data-r data-d="1">
-        <img src="photos/pracovna-sezeni.jpg" alt="Mgr. Martin Poláček při terapeutickém sezení ve své pracovně v Plzni" loading="lazy" />
+        <img src="photos/pracovna-sezeni.webp" alt="Mgr. Martin Poláček při terapeutickém sezení ve své pracovně v Plzni" loading="lazy" width="1280" height="1600" />
         <div class="metoda-tag">
           <strong>„Prožívání tady a&nbsp;teď."</strong>
           <span>V&nbsp;pracovně v&nbsp;centru Plzně</span>
@@ -1048,19 +1134,19 @@
 
     <div class="metoda-gallery" data-r>
       <figure>
-        <img src="photos/metoda-piskoviste.jpg" alt="Práce s pískovištěm a figurkami v terapii" loading="lazy" />
+        <img src="photos/metoda-piskoviste.webp" alt="Práce s pískovištěm a figurkami v terapii" loading="lazy" width="1400" height="1050" />
         <figcaption>Pískoviště &amp;&nbsp;figurky</figcaption>
       </figure>
       <figure>
-        <img src="photos/metoda-karty.jpg" alt="Práce s obrázkovými terapeutickými kartami" loading="lazy" />
+        <img src="photos/metoda-karty.webp" alt="Práce s obrázkovými terapeutickými kartami" loading="lazy" width="1400" height="1050" />
         <figcaption>Obrázkové&nbsp;karty</figcaption>
       </figure>
       <figure>
-        <img src="photos/metoda-tvorba.jpg" alt="Arteterapie — tvorba a malba při sezení" loading="lazy" />
+        <img src="photos/metoda-tvorba.webp" alt="Arteterapie — tvorba a malba při sezení" loading="lazy" width="1400" height="1050" />
         <figcaption>Tvorba a&nbsp;malba</figcaption>
       </figure>
       <figure>
-        <img src="photos/metoda-telo.jpg" alt="Práce s tělem a uvolnění napětí v terapii" loading="lazy" />
+        <img src="photos/metoda-telo.webp" alt="Práce s tělem a uvolnění napětí v terapii" loading="lazy" width="1400" height="1050" />
         <figcaption>Práce s&nbsp;tělem</figcaption>
       </figure>
     </div>
@@ -1149,22 +1235,22 @@
     <div class="prubeh-timeline">
       <div class="prubeh-step" data-r>
         <div class="prubeh-num">1</div>
-        <h4>Úvodní konzultace</h4>
+        <h3>Úvodní konzultace</h3>
         <p>Seznámíme se, promluvíme si o&nbsp;tom, co vás přivádí a&nbsp;co od terapie čekáte.</p>
       </div>
       <div class="prubeh-step" data-r data-d="1">
         <div class="prubeh-num">2</div>
-        <h4>Dohoda o spolupráci</h4>
+        <h3>Dohoda o spolupráci</h3>
         <p>Pokud si odpovídáme, podepíšeme smlouvu včetně zpracování GDPR.</p>
       </div>
       <div class="prubeh-step" data-r data-d="2">
         <div class="prubeh-num">3</div>
-        <h4>Pravidelná sezení</h4>
+        <h3>Pravidelná sezení</h3>
         <p>Nejčastěji jednou za 14&nbsp;dní, každé sezení&nbsp;50&nbsp;minut.</p>
       </div>
       <div class="prubeh-step" data-r data-d="3">
         <div class="prubeh-num">4</div>
-        <h4>Ohlédnutí</h4>
+        <h3>Ohlédnutí</h3>
         <p>Po několika sezeních se ptáme — funguje vám to, co spolu děláme?</p>
       </div>
     </div>
@@ -1178,10 +1264,10 @@
 </style>
 <section id="sezeni-foto" aria-label="Ze sezení" style="padding:0;margin:0;">
   <figure data-r style="margin:0;position:relative;overflow:hidden;">
-    <img src="photos/sezeni-klient.jpg"
+    <img src="photos/sezeni-klient.webp"
          alt="Mgr. Martin Poláček při sezení s mladým klientem — společná práce s kartami emocí"
          loading="lazy"
-         class="sezeni-img" />
+         class="sezeni-img" width="1600" height="1067" />
     <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,.62) 0%,rgba(20,16,12,.12) 42%,transparent 70%);"></div>
     <figcaption class="serif" style="position:absolute;left:0;right:0;bottom:0;padding:clamp(20px,5vw,52px);color:#fff;max-width:760px;">
       <span style="display:block;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;opacity:.85;margin-bottom:10px;font-family:inherit;">Ze sezení</span>
@@ -1222,7 +1308,7 @@
         <div class="cenik-row">
           <div>
             <div class="cenik-row-title">Individuální terapie</div>
-            <div class="cenik-row-desc">Pro děti, dospívající, mladé dospělé i&nbsp;dospělé klienty. Primárně osobně v&nbsp;Plzni — online sezení nabízím spíše výjimečně, především pokud klient nemůže přijít osobně (např. z&nbsp;důvodu nemoci nebo psychických bloků).</div>
+            <div class="cenik-row-desc">Pro děti, dospívající, mladé dospělé i&nbsp;dospělé klienty. Primárně osobně v&nbsp;Plzni — online sezení nabízím spíše výjimečně, především pokud klient nemůže přijít osobně (např. z&nbsp;důvodu nemoci nebo psychických bloků). Za sezení s&nbsp;rodiči v&nbsp;rámci terapie dítěte je účtována stejná částka.</div>
           </div>
           <div class="cenik-row-price">
             <strong>1&nbsp;000&nbsp;Kč</strong>
@@ -1298,7 +1384,7 @@
         </p>
 
         <figure style="margin:0 0 32px;border-radius:var(--radius);overflow:hidden;border:1px solid var(--linen-3)">
-          <img src="photos/budova.jpg" alt="Modrá činžovní budova na adrese Zikmunda Wintra 21, Plzeň — vchod B" loading="lazy" style="display:block;width:100%;height:auto" />
+          <img src="photos/budova.webp" alt="Modrá činžovní budova na adrese Zikmunda Wintra 21, Plzeň — vchod B" loading="lazy" style="display:block;width:100%;height:auto" width="900" height="1200" />
         </figure>
 
         <div class="kontakt-list">
@@ -1329,7 +1415,7 @@
             <div class="kontakt-label">Objednání</div>
             <div class="kontakt-val">
               Telefonicky nebo e&#8209;mailem<br>
-              <small>Odpovídám obvykle do 24&nbsp;hodin</small>
+              <small>Odpovídám obvykle do 24&nbsp;hodin (telefon vždy nezvedám, napište prosím SMS)</small>
             </div>
           </div>
         </div>
@@ -1351,6 +1437,8 @@
 </section>
 
 <!-- ========== FOOTER ========== -->
+</main>
+
 <footer>
   <div class="wrap">
     <div class="foot-grid">
@@ -1359,14 +1447,14 @@
           <span class="brand-mark">mp</span>
           <span class="brand-text">
             <strong>Mgr. Martin Poláček</strong>
-            <small>Poradenská psychoterapie · Plzeň</small>
+            <small>Psychoterapie · Plzeň</small>
           </span>
         </a>
         <p>Psychoterapeutická praxe pro dospívající, mladé dospělé&nbsp;a rodiny. Gestalt&nbsp;přístup a arteterapie.</p>
       </div>
 
       <div class="foot-col">
-        <h4>Web</h4>
+        <h3>Web</h3>
         <ul>
           <li><a href="o-mne.html">O mně</a></li>
           <li><a href="blog.html">Blog</a></li>
@@ -1379,7 +1467,7 @@
       </div>
 
       <div class="foot-col">
-        <h4>Kontakt</h4>
+        <h3>Kontakt</h3>
         <ul>
           <li><a href="tel:+420739019133">+420 739 019 133</a></li>
           <li><a href="mailto:info@terapiepolacek.cz">info@terapiepolacek.cz</a></li>
@@ -1389,7 +1477,7 @@
       </div>
 
       <div class="foot-col">
-        <h4>Najdete mě i&nbsp;zde</h4>
+        <h3>Najdete mě i&nbsp;zde</h3>
         <ul>
           <li><a href="https://www.firmy.cz/detail/13888345-mgr-martin-polacek-psychoterapie-plzen-jizni-predmesti.html" target="_blank" rel="noopener">Firmy.cz&nbsp;↗</a></li>
           <li><a href="https://czap.cz/adresar" target="_blank" rel="noopener">Adresář ČAP&nbsp;↗</a></li>
